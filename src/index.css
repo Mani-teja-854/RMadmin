@@ -1,0 +1,199 @@
+@import url("https://fonts.googleapis.com/css2?family=Urbanist:wght@400;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Jersey+10&display=swap");
+
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: "Urbanist", sans-serif;
+  overflow-x: hidden; /* Prevent horizontal scroll */
+}
+
+::-webkit-scrollbar {
+  width: 0.5rem; /* Increase scrollbar width */
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #696969; /* Scrollbar thumb color */
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background-color: #f1f1f1; /* Scrollbar track color */
+}
+
+ul {
+  list-style-type: none; /* Remove default list styling */
+  padding-left: 0; /* Remove left padding */
+}
+
+li {
+  margin-bottom: 1rem; /* Add spacing between list items */
+}
+
+.logo {
+  padding: 1rem 0 0 1rem;
+  width: 10rem;
+  height: 3rem;
+  position: absolute;
+  top: 0;   
+  left: 0; 
+}
+
+.logotext {
+  font-size: 5rem;
+  position: absolute;
+  padding-left: 1rem;
+  top: -3.4rem;
+  left: 11rem;
+  font-family: "Jersey 10", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.horizontal-line {
+  height: 0.2rem; 
+  width: 100vw;
+  background-color: black;
+  position: absolute; 
+  top: 8.3rem; 
+  left: 0;
+  margin: 0; 
+}
+
+.dashboard{
+  flex-shrink: 0;
+  position: absolute;
+  top: 8.3rem;
+  left: 0rem;
+  height:52rem;
+  width: 20%;
+  border-right: solid;
+  text-align: start;
+  padding-left:1rem;
+}
+
+.graphs {
+  margin-left: 19rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(20rem, 1fr));
+  gap: 2rem;
+  padding: 2rem;
+}
+
+.graph {
+  width: 25rem;
+  height: 17rem;
+}
+
+.tabname {
+  padding-top: 4px;
+  margin-top: 4.6rem;
+  margin-left: 16.75%;
+  font-weight: bold;
+  font-size: 1.2rem;
+  border-top: 0.15rem solid;
+  border-left: 0.15rem solid;
+  border-right: 0.15rem solid;
+  border-bottom: none;
+  width: 8rem;
+  border-radius: 0.2rem 0.2rem 0 0;
+}
+
+.dropdown {
+  position: relative;
+  display: inline-block;
+  margin-bottom: 0.2rem;
+}
+
+.dropbtn {
+  background-color: #696969;
+  color: white;
+  font-size: 16px;
+  border: none;
+  cursor: pointer;
+  width: 17rem; 
+}
+
+.dropbtn:hover, .dropbtn:focus {
+  background-color: #4f4f4f;
+}
+
+/* Dropdown Content (hidden by default) */
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #f9f9f9;
+  min-width: 17rem;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  z-index: 1;
+}
+
+/* Links inside the dropdown */
+.dropdown-content a {
+  font-weight:900;
+  color: black;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+}
+
+.dropdown-content a:hover {
+  background-color: #979797;
+}
+
+/* Show the dropdown menu on hover */
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+/* Flexbox container to hold the tabname and view windows */
+.main-container {
+  display: flex;
+  width: 100%;
+  overflow-x: auto; /* Allow horizontal scrolling if needed */
+}
+
+.viewboard {
+  border-radius: 0.2rem 0.2rem 0 0;
+  height: calc(100vh - 44.5rem);
+  border-left: 0.15rem solid black;
+  border-right: 0.15rem solid black;
+  border-top: 0.15rem solid;
+  white-space: nowrap;
+  margin-left: 1px;
+  margin-top: 4.4rem;
+  padding: 0;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.viewboard p {
+  margin: 0;
+  padding-left: 5px;
+  padding-right: 25px;
+  font-weight: bold;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  flex-grow: 1;
+}
+
+.close-button {
+  position: absolute; 
+  right: 10px; 
+  top: 50%; 
+  transform: translateY(-50%); 
+  padding: 0;
+  padding-left: 10px;
+  background-color: transparent;
+  color: black; 
+  cursor: pointer; 
+}
+
+.close-button:hover {
+  background-color: transparent;
+  color: black; 
+  outline: none;
+}
